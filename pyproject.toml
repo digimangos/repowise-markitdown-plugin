@@ -27,7 +27,7 @@ Changelog = "https://github.com/digimangos/repowise-markitdown-plugin/releases"
 markitdown = "repowise_markitdown:register"
 
 [dependency-groups]
-dev = ["pytest>=8,<9", "ruff>=0.11,<1"]
+dev = ["pytest>=8,<10", "ruff>=0.11,<1"]
 
 [tool.uv.sources]
 repowise = { git = "https://github.com/repowise-dev/repowise.git", rev = "3dacea6a27758a139b2283a35b601bc97226ea9e" }
